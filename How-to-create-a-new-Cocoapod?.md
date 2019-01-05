@@ -1,3 +1,6 @@
+# IMPORTANT
+This Wiki is not for the PUBLIC, more for my self to "remember" how to update this projects cocoapods
+## How to?
 I created this cocoapod by following these steps!
 1. Create a new project in Xcode, i used a single view application as it makes it easier to test.
 2. Build your Framework and write TESTS!
