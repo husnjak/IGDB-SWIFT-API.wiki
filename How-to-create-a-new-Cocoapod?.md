@@ -9,7 +9,7 @@ I created this cocoapod by following these steps!
 ```bash
 $ pod lib create MyLibrary
 ```  
-this creates the basic library template which we will use! 
+this creates the basic library template which we will use!   
 5. Edit your Podspec metadata, I skip the README as i'm gonna write one on Github..
  - Add Your project name
  - Add the first verison number '0.1.0'
