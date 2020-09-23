@@ -9,7 +9,7 @@ I created this cocoapod by following these steps!
 ```bash
 $ pod lib create MyLibrary
 ```  
-this creates the basic library template which we will use!
+this creates the basic library template which we will use! 
 5. Edit your Podspec metadata, I skip the README as i'm gonna write one on Github..
  - Add Your project name
  - Add the first verison number '0.1.0'
@@ -32,5 +32,5 @@ $ pod lib lint
 # This usually works
 pod 'MyLibrary', git: "https://github.com/husnjak/MyLibrary.git"
 ```
-test it so you can find all of those internal classes that should be public...
+test it so you can find all of those internal classes that should be public...  
 10. Done, tell the world!
