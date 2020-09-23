@@ -2,7 +2,7 @@
 This Wiki is not for the PUBLIC, more for my self to "remember" how to update this projects cocoapods
 
 ## Update Proto file
-1. Download the new one [here](https://api-v3.igdb.com/igdbapi.proto)
+1. Download the new one [here](https://api.igdb.com/v4/igdbapi.proto)
 2. Convert the file into a GIANT file of Swift structs using the [swift-protobuf](https://github.com/apple/swift-protobuf) library.  
 ```bash
 # Go to the directory where the .proto file lies and run this command:
