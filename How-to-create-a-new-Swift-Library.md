@@ -61,7 +61,7 @@ Pod::Spec.new do |s|
   s.documentation_url     = "https://SwiftPackageName-docs.com"
   s.homepage              = 'https://github.com/husnjak/SwiftPackageName'
   s.license               = { :type => 'MIT', :file => 'LICENSE' } # Requires a LICENSE file in the root.
-  s.author                = { 'Filip Husnjak' => 'filip@igdb.com' }
+  s.author                = { 'Author' => 'author@email.com' }
   s.source                = { :git => 'https://github.com/husnjak/SwiftPackageName.git', :tag => s.version.to_s }
   s.platforms             = { :ios => "12.0", :osx => "10.15", :watchos => "6.0" }
   s.ios.deployment_target = '12.0'
